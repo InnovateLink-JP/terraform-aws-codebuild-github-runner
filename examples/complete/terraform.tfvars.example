@@ -1,0 +1,9 @@
+aws_region               = "ap-northeast-1"
+name_prefix              = "my-app"
+github_owner             = "your-github-user-or-organization"
+github_repository        = "your-repository"
+github_connection_arn    = "arn:aws:codeconnections:ap-northeast-1:123456789012:connection/00000000-0000-0000-0000-000000000000"
+dockerhub_credential_arn = "arn:aws:secretsmanager:ap-northeast-1:123456789012:secret:ecr-pullthroughcache/dockerhub-AbCdEf"
+
+dockerhub_repositories = ["library/node", "library/postgres"]
+workflow_name_patterns = ["^CI$"]
